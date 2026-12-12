@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087f5b"><meta name="description" content="Grand Pharm — dorixona mahsulotlari va yetkazib berish xizmati.">
+  <title>Grand Pharm — Onlayn dorixona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">✦ Grand Pharm — sog‘lig‘ingiz uchun ishonchli tanlov <span>Yetkazib berish xizmati mavjud</span></div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">✚</span><span>GRAND <b>PHARM</b><small>SOG‘LIQ SARI ISHONCHLI QADAM</small></span></a>
+    <button class="mobile-menu" aria-label="Menyu">☰</button>
+    <nav class="nav"><a href="#home">Bosh sahifa</a><a href="#catalog">Katalog</a><a href="#discounts">Chegirmalar</a><a href="#delivery">Yetkazib berish</a><a href="#branches">Filiallar</a></nav>
+    <div class="header-actions"><a class="phone-link" href="tel:+998000000000">☎ <span>+998 00 000 00 00</span></a><button class="cart-button" id="openCart">🛒 <span>Savatcha</span><b id="cartCount">0</b></button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">GRAND PHARM • ONLAYN DORIXONA</span>
+        <h1>Sog‘lig‘ingizga<br><em>e’tibor</em> — biz bilan!</h1>
+        <p>Kerakli dorilar va kundalik salomatlik mahsulotlari bir joyda. Qulay xarid, ishonchli xizmat.</p>
+        <div class="hero-buttons"><a class="btn btn-light" href="#catalog">Katalogni ko‘rish <span>↗</span></a><a class="btn btn-outline" href="#delivery">Yetkazib berish</a></div>
+        <div class="hero-points"><span>✓ Keng assortiment</span><span>✓ Qulay buyurtma</span><span>✓ Tezkor xizmat</span></div>
+      </div>
+      <div class="hero-floating"><span>✦</span><div><b>Maxsus takliflar</b><small>Haftalik chegirmalarni kuzating</small></div></div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✚</span><b>Keng assortiment</b><small>100+ mahsulot</small></div><div><span>⌁</span><b>Qulay buyurtma</b><small>Bir necha bosqichda</small></div><div><span>➤</span><b>Yetkazib berish</b><small>Manzilingizgacha</small></div><div><span>♡</span><b>Mijozlar e’tibori</b><small>Doimiy yordam</small></div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="section-heading"><div><span class="eyebrow green">BO‘LIMLAR</span><h2>Kerakli mahsulotni <em>toping</em></h2></div><p>Mahsulotlarni qulay kategoriyalar bo‘yicha tanlang.</p></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="promo" id="discounts">
+      <div class="promo-copy"><span class="eyebrow">GRAND PHARM TAKLIFI</span><h2>Yaxshi xarid,<br><em>yoqimli narx!</em></h2><p>Chegirmadagi mahsulotlarni ko‘rib chiqing. Takliflar va narxlar dorixona tomonidan tasdiqlanishi kerak.</p><a class="btn btn-light" href="#catalog" data-filter-sale="true">Chegirmalarni ko‘rish ↗</a></div>
+      <div class="promo-art"><div class="promo-orbit"></div><div class="promo-card"><span>GRAND PHARM</span><b>SALE</b><strong>−15%</strong><small>Tanlangan mahsulotlarda</small></div><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-heading"><div><span class="eyebrow green">ONLAYN KATALOG</span><h2>Ommabop <em>mahsulotlar</em></h2></div><span class="catalog-count" id="productCount">110+ mahsulot</span></div>
+      <div class="catalog-tools"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Dori yoki mahsulot nomini qidiring..."><kbd>⌕</kbd></label><select id="sortSelect"><option value="popular">Tavsiya etilgan</option><option value="low">Narxi: arzondan qimmatga</option><option value="high">Narxi: qimmatdan arzonga</option></select></div>
+      <div class="filter-row" id="filterRow"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <button class="load-more" id="loadMore">Yana mahsulotlarni ko‘rish <span>↓</span></button>
+    </section>
+
+    <section class="inside-section">
+      <div class="inside-image"></div><div class="inside-copy"><span class="eyebrow green">GRAND PHARM MUHITI</span><h2>Sifatli xizmat va <em>qulay muhit</em></h2><p>Grand Pharm’da mijozlarga qulay xizmat ko‘rsatish, mahsulotlarni tartibli joylashtirish va kerakli ma’lumotni topishni osonlashtirishga intilamiz.</p><a href="#branches" class="text-link">Filiallarimizni toping <span>↗</span></a></div>
+    </section>
+
+    <section class="section service-section" id="delivery">
+      <div class="section-heading"><div><span class="eyebrow green">QULAY XIZMAT</span><h2>Buyurtma — <em>oson va qulay</em></h2></div></div>
+      <div class="service-grid"><article><span>01</span><i>⌕</i><h3>Mahsulotni tanlang</h3><p>Katalogdan kerakli mahsulotni qidiring va savatchaga qo‘shing.</p></article><article><span>02</span><i>▣</i><h3>Buyurtma qoldiring</h3><p>Aloqa ma’lumotlari va yetkazish manzilini kiriting.</p></article><article><span>03</span><i>➤</i><h3>Yetkazib berish</h3><p>Operator buyurtmani tasdiqlash uchun siz bilan bog‘lanadi.</p></article></div>
+      <p class="notice">Yetkazib berish hududi, narxi va muddati operator tomonidan tasdiqlanadi. Retsept talab qilinadigan mahsulotlar amaldagi qoidalarga muvofiq beriladi.</p>
+    </section>
+
+    <section class="branches-section" id="branches"><div class="section"><div class="section-heading"><div><span class="eyebrow green">BIZNING MANZILLAR</span><h2>Grand Pharm <em>filiallari</em></h2></div><p>Quyidagi manzil va telefonlar hozircha namuna. Ishga tushirishdan oldin haqiqiy ma’lumotlarga almashtiring.</p></div>
+      <div class="branch-grid"><article class="branch-card"><span class="branch-icon">⌖</span><h3>Markaziy filial</h3><p>Manzil: manzil ma’lumotini kiriting</p><a href="tel:+998000000000">+998 00 000 00 00</a><small>Har kuni: 08:00 — 22:00 (namuna)</small></article><article class="branch-card"><span class="branch-icon">⌖</span><h3>2-filial</h3><p>Manzil: manzil ma’lumotini kiriting</p><a href="tel:+998000000001">+998 00 000 00 01</a><small>Har kuni: 08:00 — 22:00 (namuna)</small></article><div class="map-placeholder"><span>⌖</span><b>Filiallar xaritasi</b><small>Haqiqiy manzillar kiritilgach xarita qo‘shiladi</small></div></div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand brand-footer" href="#"><span class="brand-mark">✚</span><span>GRAND <b>PHARM</b><small>SOG‘LIQ SARI ISHONCHLI QADAM</small></span></a><p>Sog‘lig‘ingiz uchun qulay xarid va e’tiborli xizmat.</p><div class="footer-contacts"><a href="tel:+998000000000">☎ +998 00 000 00 00</a><a href="tel:+998000000001">☎ +998 00 000 00 01</a></div></div><div class="footer-bottom"><span>© 2026 Grand Pharm. Barcha huquqlar himoyalangan.</span><span>Mahsulotlar haqidagi ma’lumotni xarid oldidan farmatsevt bilan aniqlashtiring.</span></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><div><span class="eyebrow green">SIZNING TANLOVINGIZ</span><h3>Savatcha <span id="drawerCount">(0)</span></h3></div><button id="closeCart" aria-label="Yopish">✕</button></div><div class="cart-items" id="cartItems"><div class="empty-cart">🛒<b>Savatcha hozircha bo‘sh</b><span>Katalogdan mahsulot tanlang.</span></div></div><div class="cart-bottom"><div class="total-line"><span>Jami</span><b id="cartTotal">0 so‘m</b></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">Buyurtmani rasmiylashtirish ↗</button><small>Buyurtma yuborish demo rejimida. Haqiqiy buyurtmalar uchun server/backend ulanishi kerak.</small></div></aside>
+
+  <div class="modal-backdrop" id="orderModal"><div class="order-modal"><button class="modal-close" id="closeModal">✕</button><span class="eyebrow green">GRAND PHARM</span><h2>Buyurtma ma’lumotlari</h2><p>Operator buyurtmani tasdiqlash uchun siz bilan bog‘lanadi.</p><form id="orderForm"><label>Ismingiz<input required name="name" placeholder="Ism familiya"></label><label>Telefon raqamingiz<input required name="phone" type="tel" placeholder="+998 __ ___ __ __"></label><label>Yetkazib berish manzili<textarea required name="address" placeholder="Ko‘cha, uy, mo‘ljal"></textarea></label><button class="btn btn-primary" type="submit">Buyurtma yuborish</button></form><small class="form-note">Demo shakl: ma’lumotlar serverga yuborilmaydi.</small></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="products.js"></script><script src="script.js"></script>
+</body></html>
